@@ -1,0 +1,34 @@
+{
+  "label": "avant",
+  "silver_rows": 21795,
+  "silver_distinct": 21795,
+  "silver_duplicates": 0,
+  "gold_rows": 20,
+  "gold_duplicates": 0,
+  "offsets": [
+    {
+      "kafka_partition": 0,
+      "offset_min": 0,
+      "offset_max": 7479,
+      "lignes": 7322,
+      "offsets_couverts": 7480,
+      "ecart": 158
+    },
+    {
+      "kafka_partition": 1,
+      "offset_min": 0,
+      "offset_max": 7429,
+      "lignes": 7252,
+      "offsets_couverts": 7430,
+      "ecart": 178
+    },
+    {
+      "kafka_partition": 2,
+      "offset_min": 0,
+      "offset_max": 7383,
+      "lignes": 7221,
+      "offsets_couverts": 7384,
+      "ecart": 163
+    }
+  ]
+}
